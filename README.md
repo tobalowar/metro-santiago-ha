@@ -4,15 +4,12 @@ Integración comunitaria. Consulta el estado de todas las líneas y estaciones c
 
 ## Instalación con HACS
 
-1. Descomprime el proyecto y crea un repositorio en GitHub con una descripción y la sección Issues habilitada.
-2. Desde la carpeta descomprimida, ejecuta `python preparar_hacs.py TU_USUARIO/TU_REPOSITORIO` con los datos reales. En Windows también puedes usar `py`. Para un repositorio de una organización, añade `--mantenedor TU_USUARIO`.
-3. Sube el contenido descomprimido al repositorio. En la raíz deben quedar `hacs.json`, `README.md` y `custom_components/`. HACS puede instalar desde la rama predeterminada.
-4. En HACS abre el menú de tres puntos, selecciona **Repositorios personalizados**, pega la URL del repositorio y elige **Integración**. Agrega el repositorio, busca **Metro de Santiago** en HACS y pulsa **Descargar**.
-5. Reinicia Home Assistant y ve a **Ajustes → Dispositivos y servicios → Añadir integración → Metro de Santiago**. Confirma el alta. Cada dispositivo representa una línea y agrupa sus sensores.
+1. En HACS abre el menú de tres puntos, selecciona **Repositorios personalizados**, pega la URL del repositorio y elige **Integración**. Agrega el repositorio, busca **Metro de Santiago** en HACS y pulsa **Descargar**.
+2. Reinicia Home Assistant y ve a **Ajustes → Dispositivos y servicios → Añadir integración → Metro de Santiago**. Confirma el alta. Cada dispositivo representa una línea y agrupa sus sensores.
 
 ## Instalación directa
 
-Copia únicamente la carpeta `custom_components/metro_santiago` en `/config/custom_components/` para que exista `/config/custom_components/metro_santiago/manifest.json`. Luego sigue el paso 5. Esta vía funciona sin preparar el repositorio.
+Copia únicamente la carpeta `custom_components/metro_santiago` en `/config/custom_components/` para que exista `/config/custom_components/metro_santiago/manifest.json`. Luego sigue el paso 2. Esta vía funciona sin preparar el repositorio.
 
 ## Estados y automatizaciones
 
