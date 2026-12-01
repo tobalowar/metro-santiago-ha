@@ -1,0 +1,13 @@
+{
+  "domain": "metro_santiago",
+  "name": "Metro de Santiago",
+  "codeowners": [
+    "@tobalowar"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/tobalowar/metro-santiago-ha#readme",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/tobalowar/metro-santiago-ha/issues",
+  "version": "0.3.0"
+}

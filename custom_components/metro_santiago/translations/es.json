@@ -1,0 +1,1 @@
+{"title":"Metro de Santiago","config":{"step":{"user":{"title":"Metro de Santiago","description":"Agregar los sensores de todas las líneas y estaciones. Se actualizarán cada minuto."}},"abort":{"already_configured":"La red de Metro ya está configurada."}}}
